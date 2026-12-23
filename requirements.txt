@@ -82,7 +82,7 @@ multidict==6.0.4
 mypy-extensions==1.0.0
 nbclassic==0.5.5
 nbclient==0.7.3
-nbconvert==7.3.1
+nbconvert==7.17.2
 nbformat==5.8.0
 nest-asyncio==1.5.6
 notebook==6.5.4
