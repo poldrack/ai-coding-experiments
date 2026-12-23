@@ -38,7 +38,7 @@ gast==0.4.0
 google-auth==2.17.2
 google-auth-oauthlib==1.0.0
 google-pasta==0.2.0
-grpcio==1.53.0
+grpcio==1.53.2
 guesslang @ git+https://github.com/poldrack/guesslang.git@55f2b70d1ae8a2145fe37b00c1c9d1b662194a88
 h5py==3.8.0
 idna==3.4
