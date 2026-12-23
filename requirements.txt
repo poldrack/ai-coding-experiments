@@ -118,7 +118,7 @@ pyflakes==2.4.0
 Pygments==2.15.0
 pyparsing==3.0.9
 pyrsistent==0.19.3
-pytest==7.3.1
+pytest==9.0.3
 python-dateutil==2.8.2
 python-json-logger==2.0.7
 pytz==2023.3
