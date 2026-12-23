@@ -115,7 +115,7 @@ pycld2==0.41
 pycodestyle==2.8.0
 pycparser==2.21
 pyflakes==2.4.0
-Pygments==2.15.0
+Pygments==2.20.0
 pyparsing==3.0.9
 pyrsistent==0.19.3
 pytest==7.3.1
